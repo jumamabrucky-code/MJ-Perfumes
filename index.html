@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>MJ Perfumes</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <h1>MJ</h1>
+
+          <span>PERFUMES</span>
+        </div>
+
+        <ul>
+          <li><a href="#home">Home</a></li>
+
+          <li><a href="#founder">Founder</a></li>
+
+          <li><a href="#shop">Shop</a></li>
+
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h2>Mabruck Perfumes</h2>
+
+        <p>Luxury Fragrances For Every Occasion</p>
+
+        <button onclick="document.getElementById('shop').scrollIntoView()">
+          Shop Now
+        </button>
+      </div>
+    </section>
+
+    <section class="founder" id="founder">
+      <div class="founder-image">
+        <img
+          src="C:/Users/thoma/OneDrive/Desktop/Perfume mabruck/Images/a008c6b4b1099fef08e3047d463d61fc.jpg"
+          alt="Mabruck Juma"
+        />
+      </div>
+
+      <div class="founder-content">
+        <h2>Mabruck Juma</h2>
+
+        <p>
+          Founder of MJ Perfumes, dedicated to bringing luxury fragrances that
+          inspire confidence, elegance and unforgettable impressions across
+          Tanzania.
+        </p>
+      </div>
+    </section>
+
+    <section class="shop" id="shop">
+      <h2>Our Collection</h2>
+
+      <div class="products">
+        <div class="product">
+          <img
+            src="C:/Users/thoma/OneDrive/Desktop/Perfume mabruck/Images/c066b8af5005a0c903ad4d6eeb790d00.jpg"
+          />
+
+          <h3>Royal Oud</h3>
+
+          <p>TZS 35,000</p>
+
+          <button onclick="addToCart('Royal Oud', 35000)">Add To Cart</button>
+        </div>
+
+        <div class="product">
+          <img
+            src="C:/Users/thoma/OneDrive/Desktop/Perfume mabruck/Images/a68d78cb7e5d716a1f9ec8dfc85145c0.jpg"
+          />
+
+          <h3>Black Musk</h3>
+
+          <p>TZS 40,000</p>
+
+          <button onclick="addToCart('Black Musk', 40000)">Add To Cart</button>
+        </div>
+
+        <div class="product">
+          <img
+            src="C:/Users/thoma/OneDrive/Desktop/Perfume mabruck/Images/5587f70876a2809297369fe613ce880c.jpg"
+          />
+
+          <h3>Arabian Gold</h3>
+
+          <p>TZS 55,000</p>
+
+          <button onclick="addToCart('Arabian Gold', 55000)">
+            Add To Cart
+          </button>
+        </div>
+
+        <div class="product">
+          <img
+            src="C:/Users/thoma/OneDrive/Desktop/Perfume mabruck/Images/646cc2b48688c0a3e3bb514a112e0b58.jpg"
+          />
+
+          <h3>Ocean Fresh</h3>
+
+          <p>TZS 30,000</p>
+
+          <button onclick="addToCart('Ocean Fresh', 30000)">Add To Cart</button>
+        </div>
+
+        <div class="product">
+          <img
+            src="C:/Users/thoma/OneDrive/Desktop/Perfume mabruck/Images/8b0c27e2996c1f59a8dea7725ff60d3c.jpg"
+          />
+
+          <h3>Midnight Desire</h3>
+
+          <p>TZS 45,000</p>
+
+          <button onclick="addToCart('Midnight Desire', 45000)">
+            Add To Cart
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="cart-icon" onclick="toggleCart()">
+      🛒
+
+      <span id="cart-count"> 0 </span>
+    </div>
+
+    <div class="cart-drawer" id="cartDrawer">
+      <div class="cart-header">
+        <h2>Shopping Cart</h2>
+
+        <button onclick="toggleCart()">✖</button>
+      </div>
+
+      <ul id="cart-items"></ul>
+
+      <h3 id="total">Total: TZS 0</h3>
+
+      <div class="checkout-form">
+        <input type="text" id="customerName" placeholder="Full Name" />
+
+        <input type="text" id="customerPhone" placeholder="Phone Number" />
+
+        <input type="text" id="customerRegion" placeholder="Region" />
+
+        <textarea
+          id="customerAddress"
+          placeholder="Delivery Address"
+        ></textarea>
+
+        <button class="checkout-btn" onclick="checkoutWhatsApp()">
+          Place Order
+        </button>
+      </div>
+    </div>
+
+    <footer id="contact">
+      <h2>MJ Perfumes</h2>
+
+      <p>Luxury Fragrances Across Tanzania</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
